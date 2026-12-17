@@ -1,0 +1,48 @@
+:root {
+  --ink: #22201d;
+  --accent: #8a3324;
+}
+
+body {
+  color: var(--ink);
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+  margin: 0;
+}
+
+a {
+  color: var(--accent);
+}
+
+img {
+  max-width: 100%;
+}
+
+header {
+  align-items: baseline;
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: 1fr auto;
+  padding: 1rem;
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding: 1rem;
+}
+
+.card {
+  border: 1px solid #b9b2a8;
+  border-radius: 0.5rem;
+  flex: 1 1 14rem;
+  padding: 1rem;
+}
+
+@media (max-width: 480px) {
+  header,
+  .cards {
+    grid-template-columns: 1fr;
+  }
+}
